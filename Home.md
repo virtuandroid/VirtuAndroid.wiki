@@ -27,21 +27,21 @@ Notably this project did not focus on secondary tasks not related to the above g
 
 # Results
 
-We achieved all of our goals, however there is still work to be done to further increase security and compatibility of VirtualXposed. While VirtualXposed is hardened against attacks, it is not impervious, and there still exists vulnerabilities affecting it. These are discussed in Task 7.
+We achieved all of our goals, however there is still work to be done to further increase security and compatibility of VirtuAndroid. While VirtuAndroid is hardened against attacks, it is not impervious, and there still exists vulnerabilities affecting it. These are discussed in Task 7.
 
 ### Finding vulnerabilities
 We successfully found and categorized multiple attacks, both between guest apps, but also from Xposed modules. All of the attacks can be found in our [Module-attacks](https://github.com/virtuandroid/Module-Attacks) repository. They are freely available and open source to make the attacks repeatable.
 
 ### Creating defenses
 We successfully mitigated almost all of our attacks. These mitigations are discussed in Task 3, 4, 5, 6, 7.   
-Notably we were able to prevent all attacks compromising the storage security of VirtualXposed, and all attacks leveraging VirtualXposed services to perform guest-to-guest attacks.
+Notably we were able to prevent all attacks compromising the storage security of VirtuAndroid, and all attacks leveraging VirtuAndroid services to perform guest-to-guest attacks.
 
 ### Creating a research environment
-We were able to create a configurable research environment which logs the behavior of all guest apps.  VirtualXposed can be configured with different security profiles to change the level of security hardening. This makes it possible for researchers to reproduce the attacks found in Task 2. Additionally, individual security policies can be adjusted to fit the user's threat model.
+We were able to create a configurable research environment which logs the behavior of all guest apps. VirtuAndroid can be configured with different security profiles to change the level of security hardening. This makes it possible for researchers to reproduce the attacks found in Task 2. Additionally, individual security policies can be adjusted to fit the user's threat model.
 
-We were able to make VirtualXposed compatible with Android 17, including the hooking framework. We also extended support for Xposed modules to x86_64 (commonly used in emulators), to further increase research availability. 
+We were able to make VirtuAndroid compatible with Android 17, including the hooking framework. We also extended support for Xposed modules to x86_64 (commonly used in emulators), to further increase research availability. 
 
-However, the upgrade to Android 17 is done as a best-effort, with no guarantees of stability or wide Android API coverage. Apps may therefore crash within VirtualXposed. Commercial virtualization apps focusing on stability rather than security will have better Android 17 support. 
+However, the upgrade to Android 17 is done as a best-effort, with no guarantees of stability or wide Android API coverage. Apps may therefore crash within VirtuAndroid. Commercial virtualization apps focusing on stability rather than security will have better Android 17 support. 
 
 # Future work
 
@@ -53,8 +53,8 @@ We found that the major remaining security issue of virtualized apps is that a d
 
 ### Increased compatibility
 
-We support installing VirtualXposed on Android 17. However, each Android Version introduces changes and new additions to the system_server Android API. In practice this means that Android apps may try to call methods which are not yet supported by VirtualXposed, causing crashes. We have tried to make VirtualXposed generally compatible with modern apps, but much work remains to make VirtualXposed truly stable.
+We support installing VirtuAndroid on Android 17. However, each Android Version introduces changes and new additions to the system_server Android API. In practice this means that Android apps may try to call methods which are not yet supported by VirtuAndroid, causing crashes. We have tried to make VirtuAndroid generally compatible with modern apps, but much work remains to make VirtuAndroid truly stable.
 
 ### Increased Xposed module support
 
-VirtualXposed by android-hacker was last updated in 2022. During this time new Xposed module API versions have been released, as have new hooking frameworks. As of 2026 the most popular hooking framework is [Vector](https://github.com/JingMatrix/Vector). We have sought to be compatible with their Xposed manager (as opposed to the Legacy Xposed manager). However, VirtualXposed does not yet support the latest module APIs, used by new Xposed modules. It only supports legacy Xposed modules. 
+VirtualXposed by android-hacker was last updated in 2022. During this time new Xposed module API versions have been released, as have new hooking frameworks. As of 2026 the most popular hooking framework is [Vector](https://github.com/JingMatrix/Vector). We have sought to be compatible with their Xposed manager (as opposed to the Legacy Xposed manager). However, VirtuAndroid does not yet support the latest module APIs, used by new Xposed modules. It only supports legacy Xposed modules. 
