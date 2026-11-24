@@ -1,0 +1,7 @@
+# VirtuAndroid
+
+VirtuAndroid will improve the security of the existing VirtualXposed framework by studying, reproducing, and mitigating abuse patterns that arise from Android application-layer virtualization. VirtualXposed allows Android applications and Xposed-like modules to run in a user-space virtual environment without root privileges, bootloader unlocking, or system-image modification. This makes it useful for research and instrumentation, but it also creates a complex execution environment where the host application, guest applications, modules, hooks, dynamically loaded code, Android framework interfaces, and device-identification surfaces interact in ways that are difficult to reason about. The project will work on the existing VirtualXposed ecosystem and use it as a concrete open-source target for security analysis. The project will address known and new attacks against app-level virtualization, including virtualization-based repackaging, guest-to-guest attacks, hook abuse, anti-virtualization bypass and several others.
+
+## Task 1 — Threat taxonomy and security model
+
+Define a broad security model for VirtualXposed-based environments, covering known and emerging abuse scenarios that go beyond classical permission and storage-isolation issues.  
