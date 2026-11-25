@@ -1,8 +1,8 @@
 # Module security
 
-## Moving from Legacy Xposed to Vector
+## Deciding to move from the Legacy Xposed to Vector
 
-To best accomplish this task we decided to update the Xposed dependency to its modern (and backwards compatible) successor: The Vector Framework. This choice was primarily due to three reasons:
+To best accomplish the task of module security we decided to update the Xposed dependency to its modern (and backwards compatible) successor: [The Vector Framework](https://github.com/JingMatrix/Vector). This choice was primarily due to three reasons:
 
 **1\. Maintained and up-to-date hooking framework**  
 The latest release of the original Xposed framework was in 2018 (8 years ago). Other hooking frameworks have thereafter continued work on Xposed-like hooking APIs. Therefore, to make this project fully applicable to new research, and compatible with widely-used modules, we needed to support an up-to-date version of the Xposed APIs. The Vector framework was determined to be the most up-to-date successor of Xposed, with active maintenance and Android 17 support.
