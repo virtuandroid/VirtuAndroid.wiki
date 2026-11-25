@@ -90,4 +90,4 @@ VirtuAndroid can be abused to support activities such as multi-accounting, rewar
 
 \[1\] D. Dai, R. Li, J. Tang, A. Davanian, and H. Yin, “Parallel Space Traveling: A Security Analysis of App-Level Virtualization in Android,” in Proceedings of the 25th ACM Symposium on Access Control Models and Technologies, New York, NY, USA: ACM, Jun. 2020, pp. 25–32. doi: 10.1145/3381991.3395608.
 
-\[2\] L. Boscolo Meneguolo, “Towards Secure Virtual Apps: Bringing Application-Level Isolation to Android Virtualization,” 2024\. \[Online\]. Available: https\://hdl.handle.net/20.500.12608/89883
+\[2\] L. Boscolo Meneguolo, “Towards Secure Virtual Apps: Bringing Application-Level Isolation to Android Virtualization,” 2024\. \[Online\]. Available: https://hdl.handle.net/20.500.12608/89883
